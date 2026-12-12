@@ -1,0 +1,141 @@
+{
+  "library": "SLCB Library",
+  "books": [
+    {
+      "isbn": "978-971-0000-11",
+      "title": "Florante at Laura",
+      "author": "Francisco Balagtas",
+      "year": 1838,
+      "copies": 4,
+      "available": true,
+      "subtitle": null,
+      "genres": [
+        "Poetry",
+        "Classic"
+      ],
+      "shelf": {
+        "floor": 2,
+        "section": "Filipiniana"
+      }
+    },
+    {
+      "isbn": "978-971-0000-12",
+      "title": "Noli Me Tangere",
+      "author": "Jose Rizal",
+      "year": 1887,
+      "copies": 3,
+      "available": true,
+      "subtitle": "The Social Cancer",
+      "genres": [
+        "Novel",
+        "Classic"
+      ],
+      "shelf": {
+        "floor": 1,
+        "section": "Filipiniana"
+      }
+    },
+    {
+      "isbn": "978-971-0000-13",
+      "title": "El Filibusterismo",
+      "author": "Jose Rizal",
+      "year": 1891,
+      "copies": 3,
+      "available": false,
+      "subtitle": "The Reign of Greed",
+      "genres": [
+        "Novel",
+        "Classic"
+      ],
+      "shelf": {
+        "floor": 1,
+        "section": "Filipiniana"
+      }
+    },
+    {
+      "isbn": "978-971-0000-14",
+      "title": "Ibong Adarna",
+      "author": "Anonymous",
+      "year": 1941,
+      "copies": 2,
+      "available": true,
+      "subtitle": null,
+      "genres": [
+        "Epic",
+        "Poetry"
+      ],
+      "shelf": {
+        "floor": 2,
+        "section": "Filipiniana"
+      }
+    },
+    {
+      "isbn": "978-971-0000-15",
+      "title": "The Little Prince",
+      "author": "Antoine de Saint-Exupery",
+      "year": 1943,
+      "copies": 5,
+      "available": false,
+      "subtitle": null,
+      "genres": [
+        "Fiction",
+        "Classic"
+      ],
+      "shelf": {
+        "floor": 3,
+        "section": "Fiction"
+      }
+    },
+    {
+      "isbn": "978-971-0000-16",
+      "title": "Introduction to Computing",
+      "author": "Peter Norton",
+      "year": 2018,
+      "copies": 6,
+      "available": true,
+      "subtitle": null,
+      "genres": [
+        "Technology",
+        "Education"
+      ],
+      "shelf": {
+        "floor": 2,
+        "section": "Computer Science"
+      }
+    },
+    {
+      "isbn": "978-971-0000-17",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "year": 2008,
+      "copies": 2,
+      "available": true,
+      "subtitle": "A Handbook of Agile Software Craftsmanship",
+      "genres": [
+        "Technology",
+        "Education"
+      ],
+      "shelf": {
+        "floor": 2,
+        "section": "Computer Science"
+      }
+    },
+    {
+      "isbn": "978-971-0000-18",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "year": 1988,
+      "copies": 4,
+      "available": false,
+      "subtitle": null,
+      "genres": [
+        "Fiction",
+        "Novel"
+      ],
+      "shelf": {
+        "floor": 3,
+        "section": "Fiction"
+      }
+    }
+  ]
+}

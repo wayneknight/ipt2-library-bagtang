@@ -1,0 +1,28 @@
+{
+  "location": "SLCB Library",
+  "books": [
+    {
+      "isbn": "978-971-0000-01",
+      "title": "Sample Book One",
+      "author": "Sample Author",
+      "year": 2020,
+      "copies": 3,
+      "available": true,
+      "genres": [
+        "Fiction",
+        "Classic"
+      ]
+    },
+    {
+      "isbn": "978-971-0000-02",
+      "title": "Sample Book Two",
+      "author": "Another Author",
+      "year": 2021,
+      "copies": 2,
+      "available": false,
+      "genres": [
+        "Education"
+      ]
+    }
+  ]
+}
